@@ -32,12 +32,32 @@
 - [chiepherd.project_assignment.delete](#19)
 
 #### Task Assignments
-- chiepherd.task_assignment.create](#20)
-- chiepherd.task_assignment.delete](#21)
-- chiepherd.task.users](#22)
-- chiepherd.user.tasks](#23)
+- [chiepherd.task_assignment.create](#20)
+- [chiepherd.task_assignment.delete](#21)
+- [chiepherd.task.users](#22)
+- [chiepherd.user.tasks](#23)
 
 ### Doc
 #### <a name="1">chiepherd.project.create</a>
-#### <a name="1">chiepherd.project.create</a>
-#### <a name="1">chiepherd.project.create</a>
+#### <a name="2">chiepherd.project.update</a>
+#### <a name="3">chiepherd.project.show</a>
+#### <a name="4">chiepherd.project.tasks</a>
+#### <a name="5">chiepherd.project.list</a>
+#### <a name="6">chiepherd.task.create</a>
+#### <a name="7">chiepherd.task.update</a>
+#### <a name="8">chiepherd.task.show</a>
+#### <a name="9">chiepherd.task.delete</a>
+#### <a name="10">chiepherd.user.update</a>
+#### <a name="11">chiepherd.user.show</a>
+#### <a name="12">chiepherd.user.list</a>
+#### <a name="13">chiepherd.user.activate</a>
+#### <a name="14">chiepherd.user.reset_password</a>
+#### <a name="15">chiepherd.project.users</a>
+#### <a name="16">chiepherd.user.projects</a>
+#### <a name="17">chiepherd.projec_assignmentt.create</a>
+#### <a name="18">chiepherd.project_assignment.upadte</a>
+#### <a name="19">chiepherd.project_assignment.delete</a>
+#### <a name="20">chiepherd.task_assignment.create</a>
+#### <a name="21">chiepherd.task_assignment.delete</a>
+#### <a name="22">chiepherd.task.users</a>
+#### <a name="23">chiepherd.users.tasks</a>
