@@ -39,7 +39,7 @@
 
 ### Doc
 #### <a name="1">chiepherd.project.create</a>
-Create a project and add a user to this as a Lead.
+Create a project and add a user to it as a Lead.
 ```yaml
 {
   name: 'Chiepherd'
