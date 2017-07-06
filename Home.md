@@ -39,6 +39,17 @@
 
 ### Doc
 #### <a name="1">chiepherd.project.create</a>
+Create a project and add a user to this as a Lead.
+```yaml
+{
+  name: 'Chiepherd'
+  label: 'project'
+  description: '...description...'
+  email: 'email@test.fr'
+}
+```
+
+
 #### <a name="2">chiepherd.project.update</a>
 #### <a name="3">chiepherd.project.show</a>
 #### <a name="4">chiepherd.project.tasks</a>
