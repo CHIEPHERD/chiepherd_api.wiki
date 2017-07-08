@@ -48,7 +48,6 @@ Create a project and add a user to it as a Lead.
 }
 ```
 
-
 ### <a name="2">chiepherd.project.update</a>
 Update a project 
 ```yaml
@@ -60,6 +59,7 @@ Update a project
   visibility: true
 }
 ```
+
 ### <a name="3">chiepherd.project.show</a>
 send the specificity of a project 
 ```yaml
@@ -67,6 +67,7 @@ send the specificity of a project
   uuid: '..an uid'
 }
 ```
+
 ### <a name="users">chiepherd.project.users</a>
 send all the user of the project 
 ```yaml
@@ -170,7 +171,15 @@ reset password of user
   passwordConfirmation: ''
 }
 ```
+
 ### <a name="15">chiepherd.project.users</a>
+get all users of a project
+```yaml
+{
+  uuid: '88bf5a0e-5f72-403c-8ae0-51258ea14ab8'
+}
+```
+
 ### <a name="16">chiepherd.user.projects</a>
 get all projects of user
 ```yaml
@@ -178,6 +187,7 @@ get all projects of user
   email: 'email@test.fr'
 }
 ```
+
 ### <a name="task">chiepherd.user.tasks</a>
 get all task of the project of an user
 ```yaml
@@ -186,6 +196,7 @@ get all task of the project of an user
   projectUuid: ''
 }
 ```
+
 ### <a name="17">chiepherd.project_assignment.create</a>
 create an assignment to a project
 ```yaml
@@ -195,6 +206,7 @@ create an assignment to a project
   rank: 'Dev'
 }
 ```
+
 ### <a name="18">chiepherd.project_assignment.update</a>
 update the assignment
 ```yaml
@@ -204,6 +216,7 @@ update the assignment
   rank: ''
 }
 ```
+
 ### <a name="19">chiepherd.project_assignment.delete</a>
 delete the assignment
 ```yaml
@@ -211,6 +224,7 @@ delete the assignment
  uuid: ''
 }
 ```
+
 ### <a name="20">chiepherd.task_assignment.create</a>
 Assign a task to an user
 ```yaml
@@ -219,6 +233,7 @@ Assign a task to an user
   taskUuid: ''
 }
 ```
+
 ### <a name="21">chiepherd.task_assignment.delete</a>
 remove a task to an user
 ```yaml
@@ -227,6 +242,7 @@ remove a task to an user
   taskUuid: ''
 }
 ```
+
 ### <a name="22">chiepherd.task.users</a>
 get all users assigned to the task
 ```yaml
@@ -234,6 +250,7 @@ get all users assigned to the task
   uuid: ''
 }
 ```
+
 ### <a name="23">chiepherd.users.tasks</a>
 get all tasks assigned to an users
 ```yaml
